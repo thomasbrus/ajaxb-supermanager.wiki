@@ -38,7 +38,7 @@ Via Heroku: `git push heroku master`.
 
 ## 10. Live db voorbereiden
 
-Herhaal vanaf stap 4, "Superteams verwijderen". Let op: deelnemers niet verwijderen. 
+Herhaal vanaf stap 4, "Superteams verwijderen". ~Let op: deelnemers niet verwijderen~. 
 
 - `heroku run rake superteams:clear`
 - ...
