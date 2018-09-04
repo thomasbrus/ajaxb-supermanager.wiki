@@ -8,9 +8,9 @@ Zie [home.html.erb](/thomasbrus/ajaxb-supermanager/blob/master/app/views/pages/h
 
 Zie [rules.html.erb](/thomasbrus/ajaxb-supermanager/blob/master/app/views/pages/rules.html.erb).
 
-## 3. Jaartallen aanpassen
+## 3. Jaartallen aanpassen & deadline.
 
-Find & replace (spreekt voor zich).
+Find & replace (spreekt voor zich) & deadline aanpassen.
 
 ## 4. Superteams verwijderen
 
