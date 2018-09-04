@@ -20,6 +20,10 @@ Find & replace (spreekt voor zich).
 
 Zie [clubs.rake](/thomasbrus/ajaxb-supermanager/blob/master/lib/tasks/clubs.rake), pas de clubs aan voor het nieuw seizoen en run `bin/rake clubs:setup`.
 
+## 6. Spelers verwijderen
+
+In principe niet nodig want gebeurd al in voorgaande stap maar als importeren (gedeeltelijk) mislukt moet je dit eventueel opnieuw doen (`bin/rake players:clear`).
+
 ## 6. Spelers importeren
 
 Exporteer Excel naar CSV, dan eerste twee regels verwijderen. Voer dan `bin/rake players:import` en zorg dat er geen waarschuwingen overblijven. Eventueel `bin/rake clubs:setup` opnieuw runnen om import op nieuw te starten.
