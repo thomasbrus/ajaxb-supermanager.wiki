@@ -30,4 +30,15 @@ Exporteer Excel naar CSV, dan eerste twee regels verwijderen. Voer dan `bin/rake
 
 ## 8. Deployen
 
-Via Heroku: `git push heroku master` && `heroku run rails .. | rake ...`, en herhaal vanaf stap 4, "Superteams verwijderen". Let op: deelnemers niet verwijderen. 
+Via Heroku: `git push heroku master`.
+
+## 9. Backup maken.
+
+`heroku pg:backups:capture`
+
+## 10. Live db voorbereiden
+
+Herhaal vanaf stap 4, "Superteams verwijderen". Let op: deelnemers niet verwijderen. 
+
+- `heroku run rake superteams:clear`
+- ...
