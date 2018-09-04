@@ -1,0 +1,19 @@
+# Seizoensvoorbereiding
+
+Handleiding voorbereiden nieuw seizoen.
+
+## 1. Welkomsbericht updaten
+
+Zie [home.html.erb](/thomasbrus/ajaxb-supermanager/blob/master/app/views/pages/home.html.erb).
+
+## 2. Regels updaten
+
+Zie [rules.html.erb](/thomasbrus/ajaxb-supermanager/blob/master/app/views/pages/rules.html.erb).
+
+## 3. Superteams verwijderen
+
+`bin/rake superteams:clear`
+
+## 4. Clubs aanpassen en opnieuw aanmaken
+
+Zie [clubs.rake](/thomasbrus/ajaxb-supermanager/blob/master/lib/tasks/clubs.rake), pas de clubs aan voor het nieuw seizoen en run `bin/rake clubs:setup`
