@@ -20,4 +20,6 @@ Find & replace (spreekt voor zich).
 
 Zie [clubs.rake](/thomasbrus/ajaxb-supermanager/blob/master/lib/tasks/clubs.rake), pas de clubs aan voor het nieuw seizoen en run `bin/rake clubs:setup`.
 
+## 6. Spelers importeren
 
+Exporteer Excel naar CSV, dan eerste twee regels verwijderen. Voer dan `bin/rake players:import` en zorg dat er geen waarschuwingen overblijven.
