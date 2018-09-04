@@ -42,3 +42,7 @@ Herhaal vanaf stap 4, "Superteams verwijderen". Let op: deelnemers niet verwijde
 
 - `heroku run rake superteams:clear`
 - ...
+
+## 11. Missende shirtjes (_precompile) 😱
+
+... en contestants verwijderen & teams verwijderen.
