@@ -40,6 +40,5 @@ Via Heroku: `git push heroku master`.
 
 Herhaal vanaf stap 4, "Superteams verwijderen". Let op: deelnemers niet verwijderen. 
 
-- `brew upgrade heroku`
 - `heroku run rake superteams:clear`
 - ...
