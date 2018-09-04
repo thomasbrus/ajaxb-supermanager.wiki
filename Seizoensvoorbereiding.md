@@ -22,4 +22,4 @@ Zie [clubs.rake](/thomasbrus/ajaxb-supermanager/blob/master/lib/tasks/clubs.rake
 
 ## 6. Spelers importeren
 
-Exporteer Excel naar CSV, dan eerste twee regels verwijderen. Voer dan `bin/rake players:import` en zorg dat er geen waarschuwingen overblijven.
+Exporteer Excel naar CSV, dan eerste twee regels verwijderen. Voer dan `bin/rake players:import` en zorg dat er geen waarschuwingen overblijven. Eventueel `bin/rake clubs:setup` opnieuw runnen om import op nieuw te starten.
