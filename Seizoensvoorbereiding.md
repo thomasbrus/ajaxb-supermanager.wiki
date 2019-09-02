@@ -28,7 +28,19 @@ In principe niet nodig want gebeurd al in voorgaande stap maar als importeren (g
 
 Exporteer Excel naar CSV (`db/data/players.csv`), dan eerste twee regels verwijderen. Zorg dat de CSV puntkomma's bevat i.p.v. komma's.
 
-Voer dan `bin/rake players:import` en zorg dat er geen waarschuwingen overblijven. Eventueel `bin/rake clubs:setup` opnieuw runnen om import op nieuw te starten.
+Voer dan `bin/rake players:import` en zorg dat er geen waarschuwingen overblijven. Eventueel `bin/rake clubs:setup` opnieuw runnen om import op nieuw te starten. Check of 't gelukt is:
+
+```ruby
+[1] pry(main)> Player.count
+   (0.2ms)  SELECT COUNT(*) FROM "players"
+=> 414
+[2] pry(main)> Club.count
+   (0.1ms)  SELECT COUNT(*) FROM "clubs"
+=> 18
+[3] pry(main)> Coach.count
+   (0.1ms)  SELECT COUNT(*) FROM "coaches"
+=> 18
+```
 
 ## 8. Deployen
 
