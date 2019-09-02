@@ -14,7 +14,7 @@ Find & replace (spreekt voor zich) & deadline aanpassen.
 
 ## 4. Superteams verwijderen
 
-`bin/rake superteams:clear`
+`bin/rake superteams:clear` (eerst lokaal).
 
 ## 5. Clubs aanpassen en opnieuw aanmaken
 
