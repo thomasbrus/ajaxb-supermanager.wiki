@@ -26,7 +26,7 @@ In principe niet nodig want gebeurd al in voorgaande stap maar als importeren (g
 
 ## 7. Spelers importeren
 
-Exporteer Excel naar CSV, dan eerste twee regels verwijderen. Voer dan `bin/rake players:import` en zorg dat er geen waarschuwingen overblijven. Eventueel `bin/rake clubs:setup` opnieuw runnen om import op nieuw te starten.
+Exporteer Excel naar CSV (`db/data/players.csv`), dan eerste twee regels verwijderen. Voer dan `bin/rake players:import` en zorg dat er geen waarschuwingen overblijven. Eventueel `bin/rake clubs:setup` opnieuw runnen om import op nieuw te starten.
 
 ## 8. Deployen
 
