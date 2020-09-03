@@ -55,6 +55,7 @@ Via Heroku: `git push heroku master`.
 Herhaal vanaf stap 4.
 
 - Superteams verwijderen (`Superteam.destroy_all`)
+- Teams/ploegen verwijderen (`Team.destroy_all`)
 - Deelnemers verwijderen (`Contestant.destroy_all`, behalve Nico & Thomas)
 - Tussenstanden verwijderen (`WeeklyRanking.destroy_all`)
 
