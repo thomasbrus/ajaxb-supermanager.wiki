@@ -54,8 +54,9 @@ Via Heroku: `git push heroku master`.
 
 Herhaal vanaf stap 4.
 
-- `heroku run rake superteams:clear`
-- ...
+- Superteams verwijderen (`Superteam.destroy_all`)
+- Deelnemers verwijderen (`Contestant.destroy_all`, behalve Nico & Thomas)
+- Tussenstanden verwijderen (`WeeklyRanking.destroy_all`)
 
 ## 11. Missende shirtjes (_precompile) 😱
 
