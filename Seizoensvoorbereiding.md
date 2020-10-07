@@ -46,11 +46,15 @@ Voer dan `bin/rake players:import` en zorg dat er geen waarschuwingen overblijve
 
 Via Heroku: `git push heroku master`.
 
-## 9. Backup maken.
+## 9. Tussenstand script updaten
+
+Zie `weekly_ranking.rb` (#parse)...
+
+## 10. Backup maken.
 
 `heroku pg:backups:capture`
 
-## 10. Live db voorbereiden
+## 11. Live db voorbereiden
 
 Herhaal vanaf stap 4.
 
