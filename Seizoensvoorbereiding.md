@@ -61,7 +61,7 @@ Herhaal vanaf stap 4:
 - `heroku run rails c`
 - Superteams verwijderen (`Superteam.destroy_all`)
 - Teams/ploegen verwijderen (`Team.destroy_all`)
-- Deelnemers verwijderen (`Contestant.where.not(email: ['huntinknico@gmail.com', 'thomas.brus@me.com']).destroy_all`)
+- Deelnemers verwijderen (`Contestant.where.not(is_admin: true).destroy_all`)
 - Tussenstanden verwijderen (`WeeklyRanking.destroy_all`)
 
 ## 11. Missende shirtjes (_precompile) 😱
