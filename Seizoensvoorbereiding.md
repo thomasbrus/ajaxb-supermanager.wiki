@@ -58,6 +58,7 @@ Zie `weekly_ranking.rb` (#parse)...
 
 Herhaal vanaf stap 4.
 
+- `heroku run rails c`
 - Superteams verwijderen (`Superteam.destroy_all`)
 - Teams/ploegen verwijderen (`Team.destroy_all`)
 - Deelnemers verwijderen (`Contestant.destroy_all`, behalve Nico & Thomas)
