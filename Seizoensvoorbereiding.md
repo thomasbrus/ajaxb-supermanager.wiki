@@ -26,7 +26,7 @@ In principe niet nodig want gebeurd al in voorgaande stap maar als importeren (g
 
 ## 7. Spelers importeren
 
-Exporteer Excel naar CSV (`db/data/players.csv`), dan eerste twee regels verwijderen. Zorg dat de CSV puntkomma's bevat i.p.v. komma's. Zorg dat de clubnamen overeenkomen met de afkortingen in `clubs.rake`.
+Upload naar Google Drive en download als CSV (`db/data/players.csv`), dan eerste twee regels verwijderen. Zorg dat de CSV komma's bevat. Zorg dat de clubnamen overeenkomen met de afkortingen in `clubs.rake`.
 
 Voer dan `bin/rake players:import` en zorg dat er geen waarschuwingen overblijven. Eventueel `bin/rake players:clear` opnieuw runnen om import opnieuw te starten. Check of 't gelukt is:
 
