@@ -1,6 +1,6 @@
-## 1. Stand opvragen
+## 1. Stand opvragen en laden in Google Drive
 
-Stand (.xlsx bestand) opvragen ter voorbeeld.
+Stand (.xlsx bestand) opvragen ter voorbeeld en uploaden in [Google Drive > Supermanager](https://drive.google.com/drive/folders/1U2vZeUYHFD4bOJAb7CRBEDNewYZny5YT).
 
 ## 2. Server opstarten lokaal
 
