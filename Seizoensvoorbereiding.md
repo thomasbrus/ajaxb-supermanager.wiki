@@ -56,7 +56,7 @@ Zie `weekly_ranking.rb` (#parse)...
 
 ## 11. Live db voorbereiden
 
-Herhaal vanaf stap 4:
+Herhaal vanaf stap 5:
 
 - `heroku run rails c`
 - Superteams verwijderen (`Superteam.destroy_all`)
