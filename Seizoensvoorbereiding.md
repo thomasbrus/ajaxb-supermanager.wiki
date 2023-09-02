@@ -56,13 +56,12 @@ Zie `weekly_ranking.rb` (#parse)...
 
 ## 11. Live db voorbereiden
 
-Herhaal vanaf stap 5:
-
 - `heroku run rails c`
 - Superteams verwijderen (`Superteam.destroy_all`)
 - Teams/ploegen verwijderen (`Team.destroy_all`)
 - Deelnemers verwijderen (`Contestant.where.not(is_admin: true).destroy_all`)
 - Tussenstanden verwijderen (`WeeklyRanking.destroy_all`)
+- Ga verder vanaf stap 5 (`heroku run rake ...`)
 
 ## 11. Missende shirtjes (_precompile) 😱
 
